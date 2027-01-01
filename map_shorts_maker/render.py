@@ -738,10 +738,10 @@ def render_video(
 def example_config() -> dict:
     """The example config written by ``map-shorts-maker init``."""
     return {
-        "title": "Naqsha 60",
+        "title": "Map Shorts",
         "heading": "Neelum Valley",
         "info_line": "Sharda bridge rescue operation jaari hai",
-        "badge": "Naqsha 60",
+        "badge": "Map Shorts",
         "date_badge": "Demo",
         "map_image": "sample_map.png",
         "highlight_polygon": [
