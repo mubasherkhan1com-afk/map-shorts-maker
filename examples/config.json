@@ -1,0 +1,49 @@
+{
+  "title": "Naqsha 60",
+  "heading": "Neelum Valley",
+  "info_line": "Sharda bridge rescue operation jaari hai",
+  "badge": "Naqsha 60",
+  "date_badge": "Demo",
+  "map_image": "sample_map.png",
+  "highlight_polygon": [
+    [
+      0.3,
+      0.18
+    ],
+    [
+      0.58,
+      0.1
+    ],
+    [
+      0.74,
+      0.3
+    ],
+    [
+      0.68,
+      0.55
+    ],
+    [
+      0.52,
+      0.78
+    ],
+    [
+      0.36,
+      0.7
+    ],
+    [
+      0.26,
+      0.44
+    ]
+  ],
+  "pin": [
+    0.52,
+    0.42
+  ],
+  "caption_text": "Ruko ruko, ye jagah map par dekho. Rescue team yahan pohanch gayi hai.",
+  "duration": 6,
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "highlight_color": "#008c46",
+  "accent_color": "#ffd100"
+}
