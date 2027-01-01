@@ -101,10 +101,10 @@ center of the mosaic is your `center` point).
 
 ```json
 {
-  "title": "Naqsha 60",
+  "title": "Map Shorts",
   "heading": "Lahore",
   "info_line": "Smog ki wajah se motorway band",
-  "badge": "Naqsha 60",
+  "badge": "Map Shorts",
   "date_badge": "1 Jan 2027",
   "center": [31.55, 74.34],
   "zoom": 9,
