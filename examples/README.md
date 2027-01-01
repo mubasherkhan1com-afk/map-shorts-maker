@@ -13,7 +13,7 @@ with a center and zoom — tiles are fetched from Esri World Imagery
 
 ```json
 {
-  "title": "Naqsha 60",
+  "title": "Map Shorts",
   "heading": "Lahore",
   "info_line": "Smog ki wajah se motorway band",
   "center": [31.55, 74.34],
