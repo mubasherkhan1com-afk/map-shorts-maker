@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "map-shorts-maker"
+version = "0.1.0"
+description = "Vertical map-animation shorts: globe intro, satellite map zoom, highlight, pin, info card and word-by-word captions. Pillow + FFmpeg, no API keys."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Mubasher Khan" }]
+keywords = ["map", "animation", "shorts", "ffmpeg", "pillow", "captions", "urdu", "news"]
+dependencies = ["Pillow>=9.0"]
+
+[project.scripts]
+map-shorts-maker = "map_shorts_maker.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/mubasherkhan1com-afk/map-shorts-maker"
+
+[tool.setuptools]
+packages = ["map_shorts_maker"]
